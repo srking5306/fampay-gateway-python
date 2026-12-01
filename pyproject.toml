@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fampay-gateway"
+version = "1.0.0"
+description = "Official Python SDK for SR King FamPay Gateway — free automated UPI payment links, order verification, and HMAC-SHA256 webhook verification."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "SR King", email = "contact@srking5306.dev" }]
+keywords = ["fampay", "upi", "payment-gateway", "telegram-bot", "india", "webhook"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://fampaygateway.lovable.app"
+Documentation = "https://fampaygateway.lovable.app/integration"
+Repository = "https://github.com/SRKing5306/fampay-gateway-python"
