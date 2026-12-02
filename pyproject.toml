@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fampay-gateway"
-version = "1.0.0"
+version = "1.0.1"
 description = "Official Python SDK for SR King FamPay Gateway — free automated UPI payment links, order verification, and HMAC-SHA256 webhook verification."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -18,6 +18,6 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://fampaygateway.lovable.app"
-Documentation = "https://fampaygateway.lovable.app/integration"
+Homepage = "https://pay.srkings.in"
+Documentation = "https://pay.srkings.in/integration"
 Repository = "https://github.com/SRKing5306/fampay-gateway-python"

@@ -11,7 +11,7 @@ class TestFamPayGateway(unittest.TestCase):
         link = gw.create_link(199, "ORD1001", "https://t.me/MyBot?start=paid_ORD1001")
         self.assertEqual(
             link,
-            "https://fampaygateway.lovable.app/pay/ABCD1234/199?order_id=ORD1001&redirect_url=https://t.me/MyBot?start=paid_ORD1001",
+            "https://pay.srkings.in/pay/ABCD1234/199?order_id=ORD1001&redirect_url=https://t.me/MyBot?start=paid_ORD1001",
         )
 
     def test_invalid_amount_raises(self):

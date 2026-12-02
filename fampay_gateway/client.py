@@ -10,7 +10,7 @@ import urllib.request
 from dataclasses import dataclass
 from typing import Any, Optional
 
-DEFAULT_BASE_URL = "https://fampaygateway.lovable.app"
+DEFAULT_BASE_URL = "https://pay.srkings.in"
 
 
 @dataclass(frozen=True)
