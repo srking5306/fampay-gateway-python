@@ -1,6 +1,6 @@
 # fampay-gateway (Python SDK)
 
-Official zero-dependency Python SDK for **[SR King FamPay Gateway](https://fampaygateway.lovable.app)** — a free, zero-fee FamPay UPI payment gateway for Indian Telegram bots, apps, and websites.
+Official zero-dependency Python SDK for **[SR King FamPay Gateway](https://pay.srkings.in)** — a free, zero-fee FamPay UPI payment gateway for Indian Telegram bots, apps, and websites.
 
 - **0% transaction fee** — payments go directly to your own FamPay UPI ID
 - **Zero external dependencies** — uses Python standard library only
@@ -38,7 +38,7 @@ is_valid = verify_webhook_signature(
 ```
 
 ## Links
-- Dashboard & Setup: [https://fampaygateway.lovable.app/dashboard](https://fampaygateway.lovable.app/dashboard)
-- Free UPI QR & Link Generator: [https://fampaygateway.lovable.app/tools](https://fampaygateway.lovable.app/tools)
-- Full Integration Docs: [https://fampaygateway.lovable.app/integration](https://fampaygateway.lovable.app/integration)
+- Dashboard & Setup: [https://pay.srkings.in/dashboard](https://pay.srkings.in/dashboard)
+- Free UPI QR & Link Generator: [https://pay.srkings.in/tools](https://pay.srkings.in/tools)
+- Full Integration Docs: [https://pay.srkings.in/integration](https://pay.srkings.in/integration)
 - Support: [Telegram @SRKING5306](https://t.me/SRKING5306)
